@@ -16,7 +16,7 @@
 
     <properties>
         <java.version>1.8</java.version>
-        <jasperreports.version>6.4.0</jasperreports.version>
+        <jasperreports.version>7.0.4</jasperreports.version>
         <jasperreports-plugin.version>2.3</jasperreports-plugin.version>
     </properties>
 
